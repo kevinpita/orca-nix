@@ -11,16 +11,16 @@
 
 let
   pname = "orca";
-  version = "1.4.322";
+  version = "1.4.323";
 
   sources = {
     x86_64-linux = {
       url = "https://github.com/stablyai/orca/releases/download/v${version}/orca-linux.AppImage";
-      hash = "sha512-iXdmdyDAapIEsJNnG+QD89k7ZtYnKTJWUmFeVizlf2hR0/fAobbgGzHB16O9206Ox1+ueVrh+rofZhDQkUW8hA==";
+      hash = "sha512-r5n4fLBaw+I8pdzwi82DaJ0S/tzA80TQ+xJND6++BHCIPCW9O2WFv2gPhvc5hAI2HrLb16eWma3h58BNtl2B2w==";
     };
     aarch64-linux = {
       url = "https://github.com/stablyai/orca/releases/download/v${version}/orca-linux-arm64.AppImage";
-      hash = "sha512-0NHgeyGTuuYQpEKCFCn2o5SYkXVm5shi0rB1N4GtHWEsGuOi2njuDkuiQJo7p27OTnPByKlJE3vwDQxI2Ws98g==";
+      hash = "sha512-CfD0D7F0iu7G2GjrJS0VLJ7FNQZn+XQ64mgi/vRwB3wfqyGqT7F3GKT2/9Jtq5nLbB//zVFLGbw4L8DFGxNN/w==";
     };
   };
 
